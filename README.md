@@ -1,5 +1,5 @@
 # Ecommerce-Analytics-Portfolio
-This project presents an end-to-end e-commerce performance analysis using the [Brazilian E-Commerce Public Dataset by Olist]([url](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)). By examining over 100,000 orders placed between 2016 and 2018, this analysis evaluates sales trends, order fulfillment efficiency, and customer satisfaction. The primary goal is to uncover operational bottlenecks, particularly around shipping delays, and measure how logistics performance directly impacts customer review scores.
+This project presents an end-to-end e-commerce performance analysis using the [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). By examining over 100,000 orders placed between 2016 and 2018, this analysis evaluates sales trends, order fulfillment efficiency, and customer satisfaction. The primary goal is to uncover operational bottlenecks, particularly around shipping delays, and measure how logistics performance directly impacts customer review scores.
 
 ## Business questions
 1. How is the overall sales performance?
@@ -12,7 +12,7 @@ This project presents an end-to-end e-commerce performance analysis using the [B
 8. What business improvements should management prioritize?
 
 ## About Dataset
-The data used in this analysis is sourced from the[ Brazilian E-Commerce Public Dataset by Olist on Kaggle]([url](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)). Provided by Olist, the largest department store in Brazilian marketplaces, the dataset comprises approximately 100k anonymized orders from 2016 to 2018.
+The data used in this analysis is sourced from the[ Brazilian E-Commerce Public Dataset by Olist on Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). Provided by Olist, the largest department store in Brazilian marketplaces, the dataset comprises approximately 100k anonymized orders from 2016 to 2018.
 
 Key Features:
 - Order & Logistics: Order timestamps, fulfillment status, freight costs, and delivery performance.
